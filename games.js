@@ -60,6 +60,16 @@ const games = [
     link: "https://flappybird.io/"
   },
   {
+    name: "Gali Gali Market",
+    img: "https://cdn.vibegamer.io/submissions/5d158b4e-1fd3-4480-b9bf-2e3337184f9f-share.a943e9cdb4.webp",
+    desc: "A browser-based scooter game through cramped Indian market lanes combining 3D free-roam courier jobs with timed and rhythm-based filmed street runs.",
+    longDesc: "Gali Gali Market is a browser game that puts you on a scooter weaving through tight bazaar alleys, stalls, and pedestrians. It pairs an open 3D Free Roam mode—complete with courier deliveries, walking, and NPC chats—with filmed-route modes like Rush, Ride Safe, and Endless where timing horns, brakes, and turns drives your score.",
+    developer : "DDennison Bertram",
+    year: 2026,
+    genre: "Browser Arcade / Scooter Simulation / Rhythm & Action Game",
+    link: "https://gali-gali-market.vercel.app/"
+  },
+  {
     name: "Namma Benglooru",
     img: "https://yt3.googleusercontent.com/cjmaeVnaC_dbB79Rrlkr-6iuXB1xmYy64C1Xbe-hPcBOACtDooQ6M9WDQoUtMUs-5F0wQTNtWuY=s900-c-k-c0x00ffffff-no-rj",
     desc: "A free, browser-based open-world game that lets you explore and drive through a stylized, vibrant virtual rendition of Koramangala, Bengaluru.",
@@ -68,6 +78,15 @@ const games = [
     year: "2026",
     genre: "Open-World Simulation / Browser Game / Action-Adventure",
     link: "https://benglooru.com/"
+  },
+  {
+    name: "Swingverse",
+    img: "https://assets.playdrop.ai/creators/earthtojake/apps/swingverse/v1.0.2/uploads/833a1116-168d-4500-8a82-1d3730b57f5d/listing/hero-landscape.png",
+    desc: "Swingverse is a zero-download 3D browser game that lets you grapple and swing between skyscrapers across a warm, hand-painted city bathed in sunset light. Players can freely explore rooftops, bridges, gardens, and city blocks or race the clock through checkpoints right in their web browser.",
+    developer : "Eearthtojake / Independent Web Creator",
+    year: "2026",
+    genre: "3D Browser Game / Grappling & Traversal / Action-Adventure",
+    link: "https://swingverse.app/"
   },
   {
     name: "2048",
